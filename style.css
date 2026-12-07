@@ -35,3 +35,19 @@ body{
 }
 
 
+/* navbar */
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 5%;
+}
+.logo{
+  display: flex;
+  color: rgb(181, 70, 89);
+}
+#heartIcon{
+  font-size: 25px;
+}
+#searchIcon{
+  display: none;
+}

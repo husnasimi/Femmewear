@@ -1,0 +1,37 @@
+/* spacing system (px)
+2 / 4 / 8 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+font size system (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+*/
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Playfair Display", serif;;
+
+}
+body{
+  background-color:#fff5f7;
+}
+/* announcement bar */
+.announcementBar{
+  padding: 10px;
+  background-color: rgb(181, 70, 89);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+#truckIcon{
+  color: white;
+}
+.announcementBarPara{
+  color: white;
+}
+
+

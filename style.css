@@ -10,22 +10,20 @@ font size system (px)
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  
-
 }
 body{
   background-color:#fff5f7;
-  font-family: "Playfair Display", serif;
+  font-family: "inter", serif;
 }
 /* announcement bar */
 .announcementBar{
-  padding: 10px;
-  background-color: rgb(181, 70, 89);
+  padding: 5px;
+  background-color: rgb(136, 57, 70);
   display: flex;
   justify-content: center;
   align-items: center;
   gap:10px;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 600;
 }
 #truckIcon{
@@ -38,28 +36,53 @@ body{
 
 /* navbar */
 .navbar{
+  color: rgb(76, 9, 20);
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 10px 5%;
+  height: fit-content;
+  gap:10px
 }
 .logo{
   display: flex;
-  color: rgb(76, 9, 20);
-  font-family:"Dancing Script", cursive; ;
+  justify-content: center;
+  align-items: center;
+  font-family:"Dancing Script", cursive; 
 }
 #heartIcon{
   font-size: 25px;
 }
-#searchIcon{
-  display: none;
-}
 .navLinks{
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: fit-content;
 }
 .navLink{
-  margin-left: 20px;
+  margin: 10px;
   list-style: none;
+}
+.navLink:hover{
+  padding: 5px;
+  background-color: pink;
+  border-radius: 10px;
 }
 .link{
 text-decoration: none;
+color:rgb(76, 9, 20);
+font-size: 14px;
+font-weight: 600;
+}
+#searchIcon{
+  display: none;
+}
+#search{
+  margin: 20px;
+  cursor: pointer;
+}
+.icon{
+  margin: 20px;
+  text-decoration: none;
+  color: rgb(76, 9, 20);
 }

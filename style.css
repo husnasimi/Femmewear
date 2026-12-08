@@ -10,11 +10,12 @@ font size system (px)
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Playfair Display", serif;;
+  
 
 }
 body{
   background-color:#fff5f7;
+  font-family: "Playfair Display", serif;
 }
 /* announcement bar */
 .announcementBar{
@@ -43,11 +44,22 @@ body{
 }
 .logo{
   display: flex;
-  color: rgb(181, 70, 89);
+  color: rgb(76, 9, 20);
+  font-family:"Dancing Script", cursive; ;
 }
 #heartIcon{
   font-size: 25px;
 }
 #searchIcon{
   display: none;
+}
+.navLinks{
+  display: flex;
+}
+.navLink{
+  margin-left: 20px;
+  list-style: none;
+}
+.link{
+text-decoration: none;
 }

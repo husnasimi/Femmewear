@@ -8,7 +8,7 @@ font size system (px)
 
 * {
   margin: 0;
-  padding: 0;
+  padding:0px;
   box-sizing: border-box;
 }
 
@@ -169,8 +169,11 @@ body {
 .benefit:last-child {
   border: none;
 }
+.products{
+  margin: 40px;
+}
 .productHead {
-  margin:40px;
+  margin:70px;
   color: rgb(76, 9, 20);
   text-align: center;
   font-size: 40px;
@@ -219,21 +222,45 @@ body {
 }
 button:hover{
   background-color: rgb(189, 130, 140);
+  color: rgb(76, 9, 20);
 }
 .about{
-  margin: 30px;
-  color: rgb(76, 9, 20);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  background:linear-gradient(rgba(0,0,0,0.3)) ,url(./images/background.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin:50px 0px;
+  padding: 40px 20px;
+  color: white;
+  text-align: center;
+  height: fit-content;
 }
 .aboutHead{
-  margin-bottom: 30px;
+  margin-bottom: 40px;
   font-weight: 600;
+   text-shadow: 0 1px 3px rgba(70,20,40,0.9);
+
+  
+}
+.aboutPara{
+  padding: 0px 240px;
+  line-height: 2;
+  font-size: 20px;
+ text-shadow: 0 1px 3px rgba(70,20,40,0.6);
+ margin-bottom: 30px;
+}
+.para{
+  margin-bottom: 10px;
 }
 .femme{
-  font-weight: 600;
+  font-weight: 700;
+}
+.aboutButton{
+  padding: 10px 30px;
+  text-align: center;
+  background-color:rgb(76, 9, 20) ;
+  border: none;
+  border-radius: 25px;
 }
 
 

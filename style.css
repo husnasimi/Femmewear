@@ -1,11 +1,3 @@
-/* spacing system (px)
-2 / 4 / 8 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
-
-font size system (px)
-10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
-*/
-
-
 * {
   margin: 0;
   padding:0px;
@@ -231,6 +223,7 @@ button:hover{
   background-repeat: no-repeat;
   margin:50px 0px;
   padding: 40px 20px;
+
   color: white;
   text-align: center;
   height: fit-content;
@@ -238,9 +231,7 @@ button:hover{
 .aboutHead{
   margin-bottom: 40px;
   font-weight: 600;
-   text-shadow: 0 1px 3px rgba(70,20,40,0.9);
-
-  
+   text-shadow: 0 1px 3px rgba(70,20,40,0.9); 
 }
 .aboutPara{
   padding: 0px 240px;
@@ -264,11 +255,75 @@ button:hover{
 }
 
 
+/* contact us*/
+.contact{
+  margin: 20px;
+  color: rgb(76, 9, 20);
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  gap: 100px;
+  
+}
+.contactBy{
+  text-align: center;
+}
+.contactHead{
+  margin-bottom:15px ;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+}
+.contactSubhead{
+  margin-bottom: 10px;
+  font-family: "Dancing Script", cursive;
+  font-size: 30px;
+}
+.contactPara{
+  margin-bottom:10px ;
+  text-align: center;
+}
+.contactSocial{
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  gap: 20px;
+}
+.messageBy{
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  background-color:pink ;
+  border-radius: 10px;
+}
+#inputArea{
+  padding: 8px;
+  background-color: white;
+  margin: 8px;
+  border-radius: 10px;
+  border: none;
+}
+.contactButton{
+padding:5px;
+border-radius: 25px;
+border: none;
+background-color: rgb(76, 9, 20);
+}
+footer{
+  background-color: rgb(76, 9, 20);
+  padding: 10px;
+  text-align: center;
+}
+html{
+  scroll-behavior: smooth;
+}
+
 
 
 
 
 /* responsive */
+
 @media(max-width:768px) {
   .announcementBarPara {
     font-size: 14px;
@@ -373,5 +428,31 @@ button:hover{
     display: flex;
     flex-direction: column;
   }
-
+.about{
+  padding: 10px;
+  margin:10px 0px;
+}
+.aboutHead{
+  margin: 10px 0px;
+  font-size:35px ;
+}
+.aboutPara{
+  padding: 0px 40px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.cardButton{
+  font-size: 14PX;
+}
+.aboutButton{
+  font-size: 14px;
+}
+.contact{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+footer{
+  font-size: 14px;
+}
 }

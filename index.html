@@ -59,10 +59,10 @@
         <i id="cancelIcon" class="fa-solid fa-x"></i>
       </label>
       <ul class="navLinks">
-        <li class="navLink"><a href="#" class="link">Home</a></li>
-        <li class="navLink"><a href="#" class="link">New Arrivals</a></li>
-        <li class="navLink"><a href="#" class="link">About</a></li>
-        <li class="navLink"><a href="#" class="link">Contact</a></li>
+        <li class="navLink"><a href="#home" class="link">Home</a></li>
+        <li class="navLink"><a href="#product" class="link">New Arrivals</a></li>
+        <li class="navLink"><a href="#about" class="link">About</a></li>
+        <li class="navLink"><a href="#contact" class="link">Contact</a></li>
       </ul>
       <div class="navIcons">
         <a href="#" class="icon"><i  class="fa-solid fa-magnifying-glass"></i></a>
@@ -72,7 +72,7 @@
     </nav>
 
     <!-- hero section -->
-    <section class="hero">
+    <section id="home" class="hero">
       <div class="heroText">
         <h1 class="heroHead">Femme Wear</h1>
         <p class="heroSubhead">Trendy Style.Timeless you</p>
@@ -107,7 +107,7 @@
     </section>
 
     <!-- products -->
-    <section class="products">
+    <section id="product" class="products">
       <!-- product head -->
       <h3 class="productHead">Shop by Category</h3>
       <!-- product -->
@@ -139,7 +139,7 @@
       </div>
     </section>
     <!-- about us -->
-     <section class="about">
+     <section id="about" class="about">
       <h1 class="aboutHead">A Little About us</h1>
       <img src="" alt="">
      <div class="aboutPara">
@@ -148,5 +148,46 @@
      </div>
      <button class="aboutButton">Discover More &rarr;</button>
      </section>
+     <!-- Contact us -->
+      <section id="contact" class="contact">
+       <div class="contactBy">
+        <h2 class="contactHead">Contact Us</h2>
+        <h3 class="contactSubhead">We'd love to hear from you!</h3>
+        <div class="contactPara">
+          <p>
+            Have a question, suggestion or need help ?
+          </p>
+          <p >Feel free to reach out to us</p>
+        </div>
+        <div class="contactSocial">
+          <!-- call icon -->
+          <div class="socialIcon">
+            <i class="fa-solid fa-phone"></i>
+            <p class="number">+91 9645478315</p>
+          </div>
+          <!-- email icon -->
+           <div class="socialIcon">
+           <i class="fa-solid fa-envelope"></i>
+           <p>inform@gmail.com</p>
+           </div>
+           <!-- location icon -->
+            <div class="socialIcon">
+               <i class="fa-solid fa-location-dot"></i>
+               <p class="location">Aluva Ernakulam</p>
+            </div>
+        </div>
+       </div>
+       <!-- contacting by -->
+        <div class="messageBy">
+          <input id="inputArea" type="text" placeholder="Your Name *" required>
+          <input id="inputArea" type="email"  placeholder="Your Email *" required>
+          <textarea id="inputArea" cols="30" rows="5" placeholder="Your Message *" required></textarea>
+          <button class="contactButton">Send Message &rarr;</button>
+        </div>
+      </section>
+      <footer>
+        <p>&copy; 2026 Femmewear. All Rights Reserved</p>
+        <p>Designed by FemmeWear</p>
+      </footer>
   </body>
 </html>

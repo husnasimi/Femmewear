@@ -96,7 +96,7 @@ body {
 
 /* hero section */
 .hero {
-  padding: 0px 25%;
+  padding: 0px 10%;
   color: rgb(76, 9, 20);
   display: flex;
   align-items: center;
@@ -120,13 +120,13 @@ body {
 
 .heroPara {
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 15px;
 }
 
 .heroSubpara {
   margin-left: 20px;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 40px;
 }
 
@@ -296,7 +296,7 @@ button:hover{
   background-color:pink ;
   border-radius: 10px;
 }
-#inputArea{
+.inputArea{
   padding: 8px;
   background-color: white;
   margin: 8px;
@@ -398,31 +398,47 @@ html{
     line-height: 2rem;
     color: white;
   }
-
+.hero{
+  padding: 3%;
+   background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+}
   .heroHead {
-    font-size: 60px;
+    font-size: 40px;
     margin-top: 40px;
   }
 
   .heroSubhead {
-    font-size: 40px;
+    font-size: 25px;
     margin-bottom: 20px;
+    font-weight: 600;
   }
 
   .heroPara,
   .heroSubpara {
-    font-size: 16px;
+    font-size: 14px;
+    margin-bottom: 15px;
   }
 
   .heroButton {
-    font-size: 10px 10px;
+    padding: 5px 10px;
     font-size: 14px;
+    color: white;
   }
 
   .benefit {
-    font-size: 14px;
+    font-size: 10px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+  }
+  .productHead{
+    font-size: 30px;
+    margin: 20px;
   }
   .productCard{
     display: flex;
@@ -446,13 +462,24 @@ html{
 }
 .aboutButton{
   font-size: 14px;
+  color:white;
 }
 .contact{
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
+.contactSocial{
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+}
+.contactButton{
+  color: white;
+  font-size: 14px;
+}
 footer{
   font-size: 14px;
+  color:white;
 }
 }

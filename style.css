@@ -427,14 +427,17 @@ html{
     font-size: 14px;
     color: white;
   }
-
+  
   .benefit {
     font-size: 10px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
+    align-items:flex-start;
     border: none;
+    padding: 0px;
+    margin: 10px;
+    
   }
   .productHead{
     font-size: 30px;

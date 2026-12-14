@@ -419,7 +419,7 @@ html{
   .heroPara,
   .heroSubpara {
     font-size: 14px;
-    margin-bottom: 15px;
+    margin-bottom: 10gitpx;
   }
 
   .heroButton {
@@ -472,10 +472,29 @@ html{
   flex-direction: column;
   gap: 20px;
 }
+.contactHead{
+  font-size: 25px;
+}
+.contactSubhead{
+  font-size:20px ;
+  font-weight: 600;
+}
+.contactPara{
+  font-size: 14px;
+}
 .contactSocial{
   font-size: 12px;
   display: flex;
   flex-direction: column;
+}
+.messageBy{
+  padding: 5px;
+  background-color:pink ;
+  border-radius: 10px;
+}
+.inputArea{
+    padding: 5px;
+  margin: 5px;
 }
 .contactButton{
   color: white;

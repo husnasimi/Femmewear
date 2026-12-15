@@ -54,13 +54,18 @@ body {
 #brandHeartIcon {
   font-size: 25px;
 }
-
-.navLinks {
+.navBarLinks{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap:200px;
+}
+.navLinks,.navIcons {
   display: flex;
   align-items: center;
   height: fit-content;
+  gap: 20px;
 }
-
 .navLink {
   margin: 10px;
   list-style: none;
@@ -85,7 +90,8 @@ body {
   cursor: pointer;
   position: absolute;
   right: 1%;
-  display: none;
+  display: none
+  
 }
 
 .icon {
@@ -322,6 +328,9 @@ html{
 
 
 
+
+
+
 /* responsive */
 
 @media(max-width:768px) {
@@ -354,49 +363,42 @@ html{
   #check{
     position: relative;
   }
-  .navLinks {
+  .navBarLinks {
     display: none;
   }
 
-  .navIcons {
+  /* .navIcons {
     display: none;
+  } */
+  
+  #check:checked~.navBarLinks {
+   display: flex;
+   flex-direction: column;
+   gap:5px;
+   position: absolute;
+   top:60px;
+   right: 0px;
+   width: 100%;
+   height: 50vh;
+   background-color: pink;
   }
-
-  #check:checked~.navLinks {
-    padding: 20px;
-    display: block;
-    position: absolute;
-    top: 80px;
-    left: 0;
-    width: 100%;
-    height: fit-content;
-    text-align: center;
-    background-color: rgb(155, 124, 129);
-    backdrop-filter:blur(5px);
+  .navLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
   }
-
-  #check:checked~.navIcons {
-    padding: 20px;
-    display:block;
-     text-align: center;
-     width: 100%;
-    background-color: rgb(155, 124, 129);
-    backdrop-filter: blur(15px);
-    position: absolute;
-    top:40px;
-    left:0px;
+  .navIcons{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
   }
-.icon{
-  color: white;
-  font-size:20px ;
-}
   .navLink {
     text-align: center;
+    margin: 8px;
   }
-
   .link {
-    line-height: 2rem;
-    color: white;
+    color:rgb(76, 9, 20) ;
+    font-weight: 600;
   }
 .hero{
   padding: 3%;
